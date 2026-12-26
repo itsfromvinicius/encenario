@@ -6,7 +6,7 @@ const path = require('path');
 const { executarRelease, PLATAFORMAS } = require('./orquestrar');
 const { criarPassos, pastasPadrao } = require('./passos');
 
-const REPOSITORIO_PADRAO = 'vinicius928e8r84/Nova-AI';
+const REPOSITORIO_PADRAO = 'itsfromvinicius/encenario';
 
 const OPCOES_COM_VALOR = { '--ref': 'ref', '--repositorio': 'repositorio', '--versao': 'versao', '--pasta-dos-logs': 'pastaDosLogs' };
 
