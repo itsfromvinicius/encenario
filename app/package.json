@@ -79,8 +79,8 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "vinicius928e8r84",
-        "repo": "Nova-AI"
+        "owner": "itsfromvinicius",
+        "repo": "encenario"
       }
     ],
     "files": [
