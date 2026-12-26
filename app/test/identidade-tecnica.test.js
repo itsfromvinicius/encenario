@@ -52,3 +52,7 @@ test('a atualização do Mac assina e confere a declaração que começa por nov
   const assinaturaDaDeclaracao = crypto.sign(null, declaracao, chavePrivada).toString('base64');
   assert.strictEqual(assinaturaConfere({ chavePublica, assinatura: assinaturaDaDeclaracao, ...PACOTE_DO_MAC }), true);
 });
+
+test('o feed de atualização dos builds novos aponta para o repositório que existe', () => {
+  assert.deepStrictEqual(pacoteDoApp.build.publish, [{ provider: 'github', owner: 'itsfromvinicius', repo: 'encenario' }]);
+});
